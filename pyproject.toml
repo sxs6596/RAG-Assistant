@@ -1,0 +1,43 @@
+[project]
+name = "documentrag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "arxiv>=2.4.0",
+    "beautifulsoup4>=4.14.3",
+    "chromadb>=1.5.2",
+    "faiss-cpu>=1.13.2",
+    "fastapi>=0.134.0",
+    "ipykernel>=7.2.0",
+    "ipython>=9.10.0",
+    "jq>=1.11.0",
+    "langchain>=1.2.10",
+    "langchain-chroma>=1.1.0",
+    "langchain-classic>=1.0.1",
+    "langchain-community>=0.4.1",
+    "langchain-experimental>=0.4.1",
+    "langchain-google-genai>=4.2.1",
+    "langchain-groq>=1.1.2",
+    "langchain-huggingface>=1.2.0",
+    "langchain-ollama>=1.0.1",
+    "langchain-openai>=1.1.10",
+    "langchain-text-splitters>=1.1.1",
+    "langextract>=1.1.1",
+    "langgraph-cli[inmem]>=0.4.12",
+    "langgraph-supervisor>=0.0.31",
+    "openai>=2.24.0",
+    "openpyxl>=3.1.5",
+    "pathlib>=1.0.1",
+    "pydantic>=2.12.5",
+    "pypdf>=6.7.4",
+    "python-dotenv>=1.2.1",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.2.3",
+    "streamlit>=1.54.0",
+    "tavily-python>=0.7.22",
+    "tiktoken>=0.12.0",
+    "uvicorn>=0.41.0",
+    "wikipedia>=1.4.0",
+]
